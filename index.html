@@ -1,0 +1,43 @@
+<header class="header">
+  <div class="logo">DOTA <span>META</span></div>
+  <div class="author">CREATED BY HAKU1337</div>
+</header>
+
+<section class="hero">
+  <div class="hero-content">
+    <div class="badge">DOTA 2 • META TRACKER</div>
+    <h1>FIND YOUR<br><span>META.</span></h1>
+    <p>Анализируй героев. Изучай мету. Поднимай MMR.</p>
+    <button onclick="document.getElementById('meta').scrollIntoView({behavior:'smooth'})">
+      СМОТРЕТЬ META →
+    </button>
+  </div>
+  <img src="https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/antimage.png" alt="Anti-Mage">
+</section>
+
+<section id="meta">
+  <div class="section-title">
+    <div>
+      <div class="badge">LIVE STATISTICS</div>
+      <h2>ПОПУЛЯРНЫЕ ГЕРОИ</h2>
+    </div>
+    <div id="heroCount">Загрузка...</div>
+  </div>
+
+  <div class="controls">
+    <input id="search" placeholder="🔎 Поиск героя...">
+
+    <select id="sort">
+      <option value="popular">По популярности</option>
+      <option value="winrate">По винрейту</option>
+      <option value="name">По имени</option>
+    </select>
+  </div>
+
+  <div id="heroes">Загрузка героев...</div>
+</section>
+
+<footer>
+  DOTA META © 2026 — HAKU1337
+  <p>Статистика предоставляется OpenDota</p>
+</footer>
